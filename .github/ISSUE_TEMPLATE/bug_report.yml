@@ -78,10 +78,11 @@ body:
   - type: textarea
     id: screenshot
     attributes:
-      label: Photo or screenshot
+      label: Photo of the log
       description: |
-        Take a photo of the TV screen with your phone (or a screenshot on a tablet) and drag or paste it into this box.
-        On a phone: tap this box, then tap "Paste, drop, or click to add files" below it to choose the picture.
+        In eufyTv, go to Settings → Show log. Take a photo of the screen with your phone (or a screenshot on a tablet). If the log is longer than one screen, scroll and take more photos.
+        Then drag or paste the photos into this box. On a phone: tap this box, then tap "Paste, drop, or click to add files" below it to choose the pictures.
+        A photo of the problem itself (an error message, a frozen picture) is also welcome.
         Anyone can see pictures posted here, so don't include passwords or your Eufy login.
     validations:
       required: false
