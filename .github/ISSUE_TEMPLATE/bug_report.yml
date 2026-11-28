@@ -1,0 +1,95 @@
+name: Bug report
+description: Something in eufyTv doesn't work as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this! The more detail you give, the faster it can be fixed.
+
+  - type: input
+    id: app_version
+    attributes:
+      label: eufyTv version
+      description: Shown in the app's Settings screen.
+      placeholder: e.g. 1.02
+    validations:
+      required: true
+
+  - type: dropdown
+    id: device_type
+    attributes:
+      label: Device type
+      options:
+        - Android TV / Google TV box
+        - Android tablet
+        - Android phone
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: device_model
+    attributes:
+      label: Device model and Android version
+      placeholder: e.g. Nvidia Shield Pro, Android TV 11
+    validations:
+      required: true
+
+  - type: input
+    id: camera
+    attributes:
+      label: Camera model(s) involved
+      description: And whether it runs on battery/solar or permanent power, and if it uses a HomeBase.
+      placeholder: e.g. SoloCam S340, solar, no HomeBase
+    validations:
+      required: true
+
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the app
+        2. Select camera ...
+        3. Press ...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Happened once
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Photo or screenshot
+      description: |
+        Take a photo of the TV screen with your phone (or a screenshot on a tablet) and drag or paste it into this box.
+        On a phone: tap this box, then tap "Paste, drop, or click to add files" below it to choose the picture.
+        Anyone can see pictures posted here, so don't include passwords or your Eufy login.
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+    validations:
+      required: false
