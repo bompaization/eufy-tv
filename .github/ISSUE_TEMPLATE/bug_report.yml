@@ -24,7 +24,6 @@ body:
       options:
         - Android TV / Google TV box
         - Android tablet
-        - Android phone
         - Other
     validations:
       required: true
