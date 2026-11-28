@@ -37,6 +37,13 @@
   ol li { margin-bottom: 8px; }
   a { color: var(--accent); }
   code { background: var(--card); border: 1px solid var(--line); padding: 1px 6px; border-radius: 4px; }
+  .code-box {
+    display: inline-flex; align-items: center; gap: 14px; margin: 0 0 20px;
+    background: var(--card); border: 1px solid var(--accent); border-radius: 10px; padding: 12px 18px;
+  }
+  .code-label { color: var(--muted); font-size: 0.95rem; }
+  .code { font-size: 1.8rem; font-weight: 700; letter-spacing: 0.08em; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .note { color: var(--muted); font-size: 0.95rem; margin-top: 16px; }
   footer { padding: 32px 0 48px; color: var(--muted); font-size: 0.9rem; }
 </style>
 </head>
@@ -51,6 +58,7 @@
       <a class="btn" href="https://github.com/bompaization/eufy-tv/issues/new/choose">Report a bug</a>
       <a class="btn" href="https://github.com/bompaization/eufy-tv/discussions">Questions &amp; ideas</a>
     </div>
+    <p class="note">On Android TV? Install with the <a href="#install">Downloader app</a> using code <strong>4884911</strong>.</p>
   </div>
 </header>
 
@@ -66,13 +74,28 @@
   </div>
 </section>
 
-<section>
+<section id="install">
   <div class="wrap">
-    <h2>Install</h2>
+    <h2>Install on Android TV (easiest: Downloader app)</h2>
+    <div class="code-box">
+      <span class="code-label">Downloader code</span>
+      <span class="code">4884911</span>
+    </div>
     <ol>
-      <li>Download the latest <code>.apk</code> from the <a href="https://github.com/bompaization/eufy-tv/releases/latest">Releases page</a>.</li>
-      <li>Copy it to your Android TV or tablet (for example with a USB stick, or an app like <em>Send Files to TV</em>).</li>
-      <li>Open the file with a file manager and allow installing from unknown sources when asked.</li>
+      <li>On your TV, open the <strong>Google Play Store</strong>, search for <strong>Downloader</strong> (by AFTVnews) and install it.</li>
+      <li>Open <strong>Downloader</strong>. Allow it access to files if it asks.</li>
+      <li>In the box on the Home screen, type the code <code>4884911</code> and press <strong>Go</strong>.</li>
+      <li>The download starts. When it's finished, choose <strong>Install</strong>.</li>
+      <li>If Android says installing from this source isn't allowed, choose <strong>Settings</strong>, switch <strong>Downloader</strong> on, press Back and choose <strong>Install</strong> again.</li>
+      <li>After installing, choose <strong>Done</strong>, then <strong>Delete</strong> to remove the downloaded file and free up space.</li>
+      <li>Start eufyTv from your apps and sign in. Later updates are offered inside the app, so you only need Downloader once.</li>
+    </ol>
+    <p class="note">Can't find the setting? On most Android TV devices it's under <em>Settings → Apps → Security &amp; restrictions → Unknown sources</em>. On Google TV you may first need to enable developer options: <em>Settings → System → About</em>, then click <em>Android TV OS build</em> 7 times.</p>
+
+    <h2 style="margin-top:32px">Install on a tablet or phone</h2>
+    <ol>
+      <li>On the device, open the <a href="https://github.com/bompaization/eufy-tv/releases/latest">Releases page</a> and tap the <code>.apk</code> file to download it.</li>
+      <li>Open the downloaded file and allow installing from this source when asked.</li>
       <li>Start eufyTv and sign in. Later updates are offered inside the app.</li>
     </ol>
   </div>
